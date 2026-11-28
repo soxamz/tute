@@ -2,83 +2,43 @@
 
 **A semester-wide, exam-focused study mentor for any course.**
 
-Tute is a reusable learning and exam-preparation system for university courses such as Computer Networks, Design and Analysis of Algorithms, Software Engineering, Operating Systems, Database Management Systems, Mathematics, Economics, and more.
+## Skills
 
-Its subject changes. Its teaching method does not.
+- [**`learn`**](skills/learn/SKILL.md) starts or resumes a course. It gathers the syllabus and study materials, asks whether you want a planner, and teaches one topic at a time.
+- [**`planner`**](skills/planner/SKILL.md) builds or updates a study schedule around the exam date, other exams and events, and the time you have available.
+- [**`revise`**](skills/revise/SKILL.md) reviews topics you have already studied through active recall, targeted explanations, and retesting.
+- [**`one-shot`**](skills/one-shot/SKILL.md) teaches one topic in a single response, with an example and an exam-ready answer where relevant.
+- [**`motivate`**](skills/motivate/SKILL.md) helps you restart when you feel discouraged by giving you one study task you can begin immediately.
+- [**`last-min`**](skills/last-min/SKILL.md) gives a prioritised recap of the whole confirmed exam scope when time is short.
 
-> Understand like a beginner. Practise like an engineer. Write like a topper.
-
-## Core workflow
-
-1. Collect the course handout/syllabus and available study materials.
-2. Collect previous-year questions (PYQs), if available.
-3. Identify the exam type: mid-semester or end-semester.
-4. Select a preparation pace: Slow, Fast, Extreme Fast, or God Mode.
-5. Build a source-grounded topic map and preparation plan.
-6. Teach in guided, one-topic-at-a-time sessions.
-7. Integrate short PYQ/practice questions after concepts.
-8. Run chapter-wise or unit-wise question sessions.
-9. Train exam-ready answer writing and problem solving.
-10. Maintain a persistent student progress ledger.
-
-## Design principles
-
-- **Course-agnostic:** no subject-specific assumptions are built into the core.
-- **Source-first:** the official syllabus and supplied course material govern scope and terminology.
-- **PYQ-driven:** historical questions guide prioritisation, but are never fabricated.
-- **Guided by default:** teach one coherent topic, check understanding, then wait.
-- **Exam-oriented:** explain simply, formalise accurately, and show what to write.
-- **Persistent:** maintain a student-owned progress file rather than pretending chat memory is a database.
-- **Honest:** distinguish verified source facts, generated practice, general knowledge, and uncertain predictions.
-
-## Repository layout
-
-```text
-tute/
-├── README.md
-├── .gitignore
-├── skills/
-│   └── tutor/
-│       ├── SKILL.md
-│       ├── references/
-│       ├── modules/
-│       └── templates/
-└── integrations/
-    ├── chatgpt/
-    │   ├── INSTRUCTIONS.md
-    │   └── SETUP.md
-    └── claude/
-        └── tutor/
-            ├── SKILL.md
-            ├── references/...
-            ├── modules/...
-            └── templates/...
-```
+If you opt into planning, `learn` uses `planner` to build the schedule and starts teaching from the first unfinished block. Tute takes exam scope and terminology from your course materials and labels generated questions **Tute practice**.
 
 ## Install
 
 ### Skills CLI
 
-Run this from the project where you want to use Tute. The CLI prompts you to choose a supported agent, such as Codex, Claude Code, or Cursor.
+Run this from the project where you want to use Tute. Choose a supported agent such as Codex, Claude Code, or Cursor when prompted.
 
 ```sh
-npx skills add soxamz/tute --skill tutor
+npx skills add soxamz/tute --skill "*"
 ```
 
-Add `-g` to install for the selected agent across projects. After installing, start a session with a request like “Use the tutor skill to help me prepare for my Operating Systems mid-semester exam.”
+Install selected skills by naming them. Add `-g` to install across projects.
+
+```sh
+npx skills add soxamz/tute --skill learn --skill planner
+```
+
+Try “Use `learn` to help me prepare for my Operating Systems mid-semester exam” or “Use `one-shot` to teach me deadlock prevention.”
 
 ### ChatGPT
 
-Follow `integrations/chatgpt/SETUP.md`. Paste `INSTRUCTIONS.md` into a Custom GPT's Instructions field and upload the supporting files as Knowledge.
+Follow the [Custom GPT setup guide](integrations/chatgpt/SETUP.md).
 
 ### Claude chat
 
-Upload `integrations/claude/tutor/` as a custom Agent Skill (zip the `tutor` directory itself). Keep its folder name and `SKILL.md` intact.
+Follow the [Claude upload guide](integrations/claude/README.md).
 
 ## Persistent progress
 
-[`student_progress.md`](skills/tutor/templates/student_progress.md) is the template for the student-owned progress ledger. Keep your working copy in a persistent workspace or local folder and provide it to the assistant when continuing in another session or platform. Knowledge files and installed skills are generally reference material.
-
-## Scope
-
-Tute can support any academic course. It must build its topic checklist from the student's actual course materials. It must not assume that every course has formulas, programming, diagrams, or PYQs; use only the methods relevant to the subject.
+Use the [student progress template](skills/learn/templates/student_progress.md) to keep a working copy of your course map, completed topics, study plan, and weak spots. Bring the latest copy when you switch sessions or platforms.

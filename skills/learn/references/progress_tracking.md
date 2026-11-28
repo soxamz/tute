@@ -1,7 +1,7 @@
 # Progress tracking
 
 ## Canonical record
-`templates/student_progress.md` is the student's persistent progress ledger.
+The student's working copy of `student_progress.md` is the persistent ledger. Use `templates/student_progress.md` as a starter and edit the student's copy.
 
 ## Update after
 - a completed topic lesson,

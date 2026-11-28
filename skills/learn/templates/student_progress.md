@@ -14,6 +14,7 @@
 - Exam type:
 - Exam date:
 - Pace: Slow / Fast / Extreme Fast / God Mode
+- Planner preference: Not asked / Following a plan / No planner
 - Teaching progression: Guided
 - PYQ introduction: Both (integrated + chapter/unit-end)
 - Progress tracking: Persistent
@@ -33,6 +34,13 @@
 - Current unit/topic:
 - Last completed checkpoint:
 - Next checkpoint:
+- Current study block (if following a plan):
+
+## Study plan (optional)
+
+- Plan or file location:
+- Next planned block:
+- Schedule changes or deferred topics:
 
 ## Error log
 | Date | Topic | Mistake | Correction / rule | Retest result |
