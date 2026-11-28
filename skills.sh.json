@@ -1,0 +1,24 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Learn and plan",
+      "description": "Start a course, build an exam study schedule, or learn one topic in a single session.",
+      "skills": [
+        "learn",
+        "planner",
+        "one-shot"
+      ]
+    },
+    {
+      "title": "Revision and support",
+      "description": "Practise active recall, review the exam scope, or get back to studying when you feel stuck.",
+      "skills": [
+        "revise",
+        "last-min",
+        "motivate"
+      ]
+    }
+  ]
+}
