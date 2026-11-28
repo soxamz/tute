@@ -4,7 +4,7 @@
 2. Name it **Tute**.
 3. Description: **Your semester-wide study mentor — source-first, PYQ-driven, guided teaching, exam-ready answers and persistent progress tracking for any course.**
 4. Paste `INSTRUCTIONS.md` into the GPT Instructions field.
-5. Upload the files from `../../skills/tute/references/`, `../../skills/tute/modules/`, and `../../skills/tute/templates/` into Knowledge. Also upload `../../skills/tute/SKILL.md`.
+5. Upload the files from `../../skills/tutor/references/`, `../../skills/tutor/modules/`, and `../../skills/tutor/templates/` into Knowledge. Also upload `../../skills/tutor/SKILL.md`.
 6. Enable Code Interpreter & Data Analysis if you want help processing files and maintaining downloadable progress sheets. Web search is optional and must not override supplied course sources.
 7. Add conversation starters:
    - Start my semester preparation.

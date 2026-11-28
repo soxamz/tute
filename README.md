@@ -38,7 +38,7 @@ tute/
 ├── README.md
 ├── .gitignore
 ├── skills/
-│   └── tute/
+│   └── tutor/
 │       ├── SKILL.md
 │       ├── references/
 │       ├── modules/
@@ -48,7 +48,7 @@ tute/
     │   ├── INSTRUCTIONS.md
     │   └── SETUP.md
     └── claude/
-        └── tute/
+        └── tutor/
             ├── SKILL.md
             ├── references/...
             ├── modules/...
@@ -62,10 +62,10 @@ tute/
 Run this from the project where you want to use Tute. The CLI prompts you to choose a supported agent, such as Codex, Claude Code, or Cursor.
 
 ```sh
-npx skills add soxamz/tute --skill tute
+npx skills add soxamz/tute --skill tutor
 ```
 
-Add `-g` to install for the selected agent across projects. After installing, start a session with a request like “Use Tute to help me prepare for my Operating Systems mid-semester exam.”
+Add `-g` to install for the selected agent across projects. After installing, start a session with a request like “Use the tutor skill to help me prepare for my Operating Systems mid-semester exam.”
 
 ### ChatGPT
 
@@ -73,11 +73,11 @@ Follow `integrations/chatgpt/SETUP.md`. Paste `INSTRUCTIONS.md` into a Custom GP
 
 ### Claude chat
 
-Upload `integrations/claude/tute/` as a custom Agent Skill (zip the `tute` directory itself). Keep its folder name and `SKILL.md` intact.
+Upload `integrations/claude/tutor/` as a custom Agent Skill (zip the `tutor` directory itself). Keep its folder name and `SKILL.md` intact.
 
 ## Persistent progress
 
-[`student_progress.md`](skills/tute/templates/student_progress.md) is the template for the student-owned progress ledger. Keep your working copy in a persistent workspace or local folder and provide it to the assistant when continuing in another session or platform. Knowledge files and installed skills are generally reference material.
+[`student_progress.md`](skills/tutor/templates/student_progress.md) is the template for the student-owned progress ledger. Keep your working copy in a persistent workspace or local folder and provide it to the assistant when continuing in another session or platform. Knowledge files and installed skills are generally reference material.
 
 ## Scope
 
