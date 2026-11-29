@@ -1,6 +1,4 @@
-# tute
-
-**A semester-wide, exam-focused study mentor for any course.**
+<img alt="tute" src="https://shieldcn.dev/header/gradient.svg?title=tute&subtitle=A+semester-wide%2C+exam-focused+study+mentor+for+any+course&logo=vercel&mode=dark&align=left&font=geist">
 
 ## Skills
 
